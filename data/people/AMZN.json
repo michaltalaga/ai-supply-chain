@@ -23,13 +23,93 @@
       "name": "Jeff Bezos"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=AMZN",
     "top_holders": "https://finance.yahoo.com/quote/AMZN/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-18",
+      "name": "Huttenlocher Daniel P",
+      "role": "Director",
+      "type": "Sale",
+      "price": 259.63,
+      "shares": 783,
+      "value_usd": 203290,
+      "post_holding": 26930
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "type": "Sale",
+      "price": 261.08,
+      "shares": 3741,
+      "value_usd": 976711,
+      "post_holding": 479292
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 9352,
+      "value_usd": 0,
+      "post_holding": 483033
+    },
+    {
+      "date": "2026-11-15",
+      "name": "SMITH BRAD D",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 2605,
+      "value_usd": 0,
+      "post_holding": 20215
+    },
+    {
+      "date": "2026-11-15",
+      "name": "COOPER EDITH W",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 2042,
+      "value_usd": 0,
+      "post_holding": 10264
+    },
+    {
+      "date": "2026-11-15",
+      "name": "STONESIFER PATRICIA Q",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 1565,
+      "value_usd": 0,
+      "post_holding": 55204
+    },
+    {
+      "date": "2026-11-15",
+      "name": "RUBINSTEIN JONATHAN",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 1565,
+      "value_usd": 0,
+      "post_holding": 76513
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Huttenlocher Daniel P",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 1565,
+      "value_usd": 0,
+      "post_holding": 27713
+    },
     {
       "date": "2026-11-02",
       "name": "Herrington Douglas J",
@@ -179,46 +259,6 @@
       "shares": 2343,
       "value_usd": 0,
       "post_holding": 122123
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Reynolds Shelley",
-      "role": "Vice President",
-      "type": "Sale",
-      "price": 259.01,
-      "shares": 2343,
-      "value_usd": 606854,
-      "post_holding": 119780
-    },
-    {
-      "date": "2026-08-17",
-      "name": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores",
-      "type": "Sale",
-      "price": 262.76,
-      "shares": 3741,
-      "value_usd": 982993,
-      "post_holding": 467138
-    },
-    {
-      "date": "2026-08-15",
-      "name": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores",
-      "type": "Option Exercise",
-      "price": 0,
-      "shares": 9352,
-      "value_usd": 0,
-      "post_holding": 470879
-    },
-    {
-      "date": "2026-08-03",
-      "name": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores",
-      "type": "Sale",
-      "price": 278.39,
-      "shares": 1000,
-      "value_usd": 278390,
-      "post_holding": 483527
     }
   ],
   "top_holders": [

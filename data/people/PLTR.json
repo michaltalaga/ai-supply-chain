@@ -23,13 +23,23 @@
       "name": "Shyam Sankar"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=PLTR",
     "top_holders": "https://finance.yahoo.com/quote/PLTR/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-13",
+      "name": "Moore Alexander D.",
+      "role": "Director",
+      "type": "Sale",
+      "price": 168.32,
+      "shares": 16000,
+      "value_usd": 2693099,
+      "post_holding": 1031095
+    },
     {
       "date": "2026-11-11",
       "name": "Sankar Shyam",
@@ -149,46 +159,6 @@
       "shares": 2055,
       "value_usd": 359271,
       "post_holding": 58171
-    },
-    {
-      "date": "2026-08-20",
-      "name": "Karp Alexander C.",
-      "role": "See Remarks",
-      "type": "Sale",
-      "price": 174.79,
-      "shares": 492348,
-      "value_usd": 86057473,
-      "post_holding": 6432258
-    },
-    {
-      "date": "2026-08-17",
-      "name": "Moore Alexander D.",
-      "role": "Director",
-      "type": "Sale",
-      "price": 174.28,
-      "shares": 16000,
-      "value_usd": 2788463,
-      "post_holding": 1079095
-    },
-    {
-      "date": "2026-08-06",
-      "name": "Sankar Shyam",
-      "role": "See Remarks",
-      "type": "Sale",
-      "price": 155.7,
-      "shares": 35000,
-      "value_usd": 5449544,
-      "post_holding": 642786
-    },
-    {
-      "date": "2026-08-05",
-      "name": "Stat Lauren Elaina Friedman",
-      "role": "Director",
-      "type": "Sale",
-      "price": 165,
-      "shares": 3032,
-      "value_usd": 500280,
-      "post_holding": 54107
     }
   ],
   "top_holders": [

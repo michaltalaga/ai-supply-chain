@@ -20,13 +20,63 @@
       "note": "former CEO"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=SNOW",
     "top_holders": "https://finance.yahoo.com/quote/SNOW/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-19",
+      "name": "Slootman Frank",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 8.88,
+      "shares": 74647,
+      "value_usd": 662865,
+      "post_holding": 93671
+    },
+    {
+      "date": "2026-11-19",
+      "name": "Slootman Frank",
+      "role": "Director",
+      "type": "Sale",
+      "price": 293.43,
+      "shares": 74647,
+      "value_usd": 21903918,
+      "post_holding": 19024
+    },
+    {
+      "date": "2026-11-18",
+      "name": "Dageville Benoit",
+      "role": "Director",
+      "type": "Sale",
+      "price": 276.89,
+      "shares": 50000,
+      "value_usd": 13844500,
+      "post_holding": 2184875
+    },
+    {
+      "date": "2026-11-18",
+      "name": "Slootman Frank",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 8.88,
+      "shares": 225353,
+      "value_usd": 2001135,
+      "post_holding": 244377
+    },
+    {
+      "date": "2026-11-18",
+      "name": "Slootman Frank",
+      "role": "Director",
+      "type": "Sale",
+      "price": 277.17,
+      "shares": 225353,
+      "value_usd": 62461442,
+      "post_holding": 19024
+    },
     {
       "date": "2026-11-06",
       "name": "Speiser Michael L",
@@ -146,66 +196,6 @@
       "shares": 15000,
       "value_usd": 5123550,
       "post_holding": 313738
-    },
-    {
-      "date": "2026-09-23",
-      "name": "Dageville Benoit",
-      "role": "Director",
-      "type": "Sale",
-      "price": 339.08,
-      "shares": 50000,
-      "value_usd": 16954000,
-      "post_holding": 2434879
-    },
-    {
-      "date": "2026-09-23",
-      "name": "Beaulier Jonathan Mead",
-      "role": "Chief Revenue Officer",
-      "type": "Sale",
-      "price": 336.36,
-      "shares": 755,
-      "value_usd": 253953,
-      "post_holding": 211619
-    },
-    {
-      "date": "2026-09-21",
-      "name": "Slootman Frank",
-      "role": "Director",
-      "type": "Option Exercise",
-      "price": 8.88,
-      "shares": 102791,
-      "value_usd": 912784,
-      "post_holding": 121815
-    },
-    {
-      "date": "2026-09-21",
-      "name": "Slootman Frank",
-      "role": "Director",
-      "type": "Sale",
-      "price": 335.22,
-      "shares": 102791,
-      "value_usd": 34457293,
-      "post_holding": 19024
-    },
-    {
-      "date": "2026-09-18",
-      "name": "Slootman Frank",
-      "role": "Director",
-      "type": "Option Exercise",
-      "price": 8.88,
-      "shares": 197209,
-      "value_usd": 1751216,
-      "post_holding": 216233
-    },
-    {
-      "date": "2026-09-18",
-      "name": "Slootman Frank",
-      "role": "Director",
-      "type": "Sale",
-      "price": 334.1,
-      "shares": 197209,
-      "value_usd": 65888248,
-      "post_holding": 19024
     }
   ],
   "top_holders": [

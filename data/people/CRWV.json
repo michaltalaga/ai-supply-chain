@@ -18,7 +18,7 @@
       "name": "Nitin Agrawal"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=CRWV",
@@ -175,56 +175,6 @@
       "shares": 78552,
       "value_usd": 6888225,
       "post_holding": 548935
-    },
-    {
-      "date": "2026-09-30",
-      "name": "Goldberg Chen",
-      "role": "EVP, Product & Engineering",
-      "type": "Sale",
-      "price": 87.69,
-      "shares": 5,
-      "value_usd": 438,
-      "post_holding": 50553
-    },
-    {
-      "date": "2026-09-30",
-      "name": "Baker Jeff",
-      "role": "Principal Accounting Officer",
-      "type": "Sale",
-      "price": 87.69,
-      "shares": 5,
-      "value_usd": 438,
-      "post_holding": 8340
-    },
-    {
-      "date": "2026-09-30",
-      "name": "Agrawal Nitin",
-      "role": "Chief Financial Officer",
-      "type": "Sale",
-      "price": 87.69,
-      "shares": 5,
-      "value_usd": 438,
-      "post_holding": 132599
-    },
-    {
-      "date": "2026-09-29",
-      "name": "Intrator Michael N",
-      "role": "CEO and President",
-      "type": "Sale",
-      "price": 86.65,
-      "shares": 200000,
-      "value_usd": 17330160,
-      "post_holding": 487129
-    },
-    {
-      "date": "2026-09-29",
-      "name": "Intrator Michael N",
-      "role": "CEO and President",
-      "type": "Sale",
-      "price": 86.65,
-      "shares": 107692,
-      "value_usd": 9331610,
-      "post_holding": 0
     }
   ],
   "top_holders": [

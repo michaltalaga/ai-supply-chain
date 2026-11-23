@@ -23,7 +23,7 @@
       "name": "Manuvir Das"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated; cross-check stockanalysis.com/stocks/nvda/people/",
     "insider_trades": "https://finviz.com/quote.ashx?t=NVDA",
@@ -199,16 +199,6 @@
       "shares": 42650,
       "value_usd": 7458954,
       "post_holding": 881387
-    },
-    {
-      "date": "2026-03-20",
-      "name": "Kress Colette",
-      "role": "EVP & Chief Financial Officer",
-      "type": "Sale",
-      "price": 174.89,
-      "shares": 20000,
-      "value_usd": 3497752,
-      "post_holding": 83060
     },
     {
       "date": "2026-03-19",

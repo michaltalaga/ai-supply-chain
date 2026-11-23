@@ -30,13 +30,193 @@
       "name": "Chris Cox"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=META",
     "top_holders": "https://finance.yahoo.com/quote/META/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-17",
+      "name": "LI SUSAN J",
+      "role": "Chief Financial Officer",
+      "type": "Sale",
+      "price": 622.05,
+      "shares": 9196,
+      "value_usd": 5720398,
+      "post_holding": 13186
+    },
+    {
+      "date": "2026-11-17",
+      "name": "Mahoney Curtis J.",
+      "role": "Chief Legal Officer",
+      "type": "Sale",
+      "price": 625,
+      "shares": 1559,
+      "value_usd": 974375,
+      "post_holding": 2796
+    },
+    {
+      "date": "2026-11-17",
+      "name": "Bosworth Andrew",
+      "role": "Chief Technology Officer",
+      "type": "Sale",
+      "price": 625,
+      "shares": 7847,
+      "value_usd": 4904375,
+      "post_holding": 1242
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "type": "Sale",
+      "price": 640.39,
+      "shares": 939,
+      "value_usd": 601326,
+      "post_holding": 10853
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "type": "Sale",
+      "price": 640.39,
+      "shares": 629,
+      "value_usd": 402805,
+      "post_holding": 719
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Anderson Aaron",
+      "role": "Chief Accounting Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 2450,
+      "value_usd": 0,
+      "post_holding": 7657
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Arnold John Douglas",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 168,
+      "value_usd": 0,
+      "post_holding": 3497
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Cox Christopher K",
+      "role": "Chief Product Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 16390,
+      "value_usd": 0,
+      "post_holding": 200906
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Collison Patrick",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 102,
+      "value_usd": 0,
+      "post_holding": 1268
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Elkann John",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 109,
+      "value_usd": 0,
+      "post_holding": 1554
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Powell Dina H.",
+      "role": "President and Vice Chairman",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 7733,
+      "value_usd": 0,
+      "post_holding": 18559
+    },
+    {
+      "date": "2026-11-15",
+      "name": "LI SUSAN J",
+      "role": "Chief Financial Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 13957,
+      "value_usd": 0,
+      "post_holding": 29303
+    },
+    {
+      "date": "2026-11-15",
+      "name": "LI SUSAN J",
+      "role": "Chief Financial Officer",
+      "type": "Sale",
+      "price": 641.69,
+      "shares": 2127,
+      "value_usd": 1364875,
+      "post_holding": 15346
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Mahoney Curtis J.",
+      "role": "Chief Legal Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 4757,
+      "value_usd": 0,
+      "post_holding": 6714
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Songhurst Charles",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 109,
+      "value_usd": 0,
+      "post_holding": 1469
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Bosworth Andrew",
+      "role": "Chief Technology Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 16389,
+      "value_usd": 0,
+      "post_holding": 17217
+    },
+    {
+      "date": "2026-11-15",
+      "name": "White Dana",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 109,
+      "value_usd": 0,
+      "post_holding": 1613
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 16390,
+      "value_usd": 0,
+      "post_holding": 19538
+    },
     {
       "date": "2026-11-09",
       "name": "Olivan Javier",
@@ -86,136 +266,6 @@
       "shares": 20951,
       "value_usd": 12774646,
       "post_holding": 0
-    },
-    {
-      "date": "2026-10-26",
-      "name": "Alford Peggy",
-      "role": "Director",
-      "type": "Sale",
-      "price": 640,
-      "shares": 390,
-      "value_usd": 249600,
-      "post_holding": 2450
-    },
-    {
-      "date": "2026-10-26",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 640,
-      "shares": 946,
-      "value_usd": 605440,
-      "post_holding": 5040
-    },
-    {
-      "date": "2026-10-26",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 640,
-      "shares": 629,
-      "value_usd": 402560,
-      "post_holding": 890
-    },
-    {
-      "date": "2026-10-19",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 707.2,
-      "shares": 946,
-      "value_usd": 669011,
-      "post_holding": 5986
-    },
-    {
-      "date": "2026-10-19",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 707.2,
-      "shares": 629,
-      "value_usd": 444829,
-      "post_holding": 947
-    },
-    {
-      "date": "2026-10-12",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 728.1,
-      "shares": 946,
-      "value_usd": 688783,
-      "post_holding": 6932
-    },
-    {
-      "date": "2026-10-12",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 728.1,
-      "shares": 629,
-      "value_usd": 457975,
-      "post_holding": 1004
-    },
-    {
-      "date": "2026-10-05",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 728.08,
-      "shares": 946,
-      "value_usd": 688764,
-      "post_holding": 7878
-    },
-    {
-      "date": "2026-10-05",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 728.08,
-      "shares": 629,
-      "value_usd": 457962,
-      "post_holding": 1061
-    },
-    {
-      "date": "2026-09-28",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 750.42,
-      "shares": 946,
-      "value_usd": 709902,
-      "post_holding": 8824
-    },
-    {
-      "date": "2026-09-28",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 748.91,
-      "shares": 629,
-      "value_usd": 471064,
-      "post_holding": 1118
-    },
-    {
-      "date": "2026-09-24",
-      "name": "Zuckerberg Mark",
-      "role": "COB and CEO",
-      "type": "Sale",
-      "price": 777.44,
-      "shares": 27474,
-      "value_usd": 21359454,
-      "post_holding": 0
-    },
-    {
-      "date": "2026-09-21",
-      "name": "Cox Christopher K",
-      "role": "Chief Product Officer",
-      "type": "Sale",
-      "price": 712.76,
-      "shares": 40000,
-      "value_usd": 28510260,
-      "post_holding": 184516
     }
   ],
   "top_holders": [

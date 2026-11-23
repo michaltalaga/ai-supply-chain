@@ -32,13 +32,33 @@
       "name": "John Giannandrea"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=AAPL",
     "top_holders": "https://finance.yahoo.com/quote/AAPL/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-17",
+      "name": "Newstead Jennifer",
+      "role": "SVP, GC and Government Affairs",
+      "type": "Sale",
+      "price": 352.77,
+      "shares": 2398,
+      "value_usd": 845942,
+      "post_holding": 25200
+    },
+    {
+      "date": "2026-11-16",
+      "name": "LEVINSON ARTHUR D",
+      "role": "Director",
+      "type": "Sale",
+      "price": 352.95,
+      "shares": 90000,
+      "value_usd": 31765653,
+      "post_holding": 3609576
+    },
     {
       "date": "2026-11-10",
       "name": "Newstead Jennifer",
@@ -228,26 +248,6 @@
       "shares": 1439,
       "value_usd": 442852,
       "post_holding": 40107
-    },
-    {
-      "date": "2026-06-16",
-      "name": "Borders Ben",
-      "role": "Principal Accounting Officer",
-      "type": "Sale",
-      "price": 295.14,
-      "shares": 116,
-      "value_usd": 34236,
-      "post_holding": 38713
-    },
-    {
-      "date": "2026-05-27",
-      "name": "LEVINSON ARTHUR D",
-      "role": "Director",
-      "type": "Sale",
-      "price": 311.02,
-      "shares": 50000,
-      "value_usd": 15551000,
-      "post_holding": 3764576
     }
   ],
   "top_holders": [

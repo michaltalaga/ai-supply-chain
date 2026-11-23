@@ -20,13 +20,33 @@
       "note": "leads N2/N1.4 nodes"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=TSM",
     "top_holders": "https://finance.yahoo.com/quote/TSM/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-20",
+      "name": "Lu Lee-Chung",
+      "role": "VP",
+      "type": "Buy",
+      "price": 60.57,
+      "shares": 5000,
+      "value_usd": 302850,
+      "post_holding": 20000
+    },
+    {
+      "date": "2026-11-17",
+      "name": "BURNS URSULA M",
+      "role": "Director",
+      "type": "Buy",
+      "price": 363.67,
+      "shares": 1375,
+      "value_usd": 500039,
+      "post_holding": 4375
+    },
     {
       "date": "2026-11-06",
       "name": "Wu Shien-Yang",
@@ -296,26 +316,6 @@
       "shares": 33,
       "value_usd": 2326,
       "post_holding": 266
-    },
-    {
-      "date": "2026-11-06",
-      "name": "Chang Tzonz-Sheng",
-      "role": "SVP",
-      "type": "Buy",
-      "price": 70.5,
-      "shares": 55,
-      "value_usd": 3878,
-      "post_holding": 107
-    },
-    {
-      "date": "2026-11-06",
-      "name": "Chin Yung-Pei",
-      "role": "EVP and Co-COO",
-      "type": "Buy",
-      "price": 70.5,
-      "shares": 73,
-      "value_usd": 5146,
-      "post_holding": 8646
     }
   ],
   "top_holders": [

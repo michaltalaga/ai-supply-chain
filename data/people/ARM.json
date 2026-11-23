@@ -20,13 +20,83 @@
       "note": "SoftBank owns ~90%"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=ARM",
     "top_holders": "https://finance.yahoo.com/quote/ARM/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-17",
+      "name": "Grisenthwaite Richard Roy",
+      "role": "Chief Architect",
+      "type": "Sale",
+      "price": 180.4,
+      "shares": 5762,
+      "value_usd": 1039465,
+      "post_holding": 0
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Bartels Laura Kathleen",
+      "role": "Chief Accounting Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 1680,
+      "value_usd": 0,
+      "post_holding": 14734
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Abbey William",
+      "role": "Chief Commercial Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 10801,
+      "value_usd": 0,
+      "post_holding": 31364
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Child Jason",
+      "role": "Chief Financial Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 32404,
+      "value_usd": 0,
+      "post_holding": 185846
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Collins Spencer",
+      "role": "Chief Legal Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 32404,
+      "value_usd": 0,
+      "post_holding": 32404
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Eaton Charlotte Claire",
+      "role": "Chief People Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 37159,
+      "value_usd": 0,
+      "post_holding": 37355
+    },
+    {
+      "date": "2026-11-16",
+      "name": "Grisenthwaite Richard Roy",
+      "role": "Chief Architect",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 10801,
+      "value_usd": 0,
+      "post_holding": 10839
+    },
     {
       "date": "2026-09-21",
       "name": "Child Jason",
@@ -168,16 +238,6 @@
       "post_holding": 43353
     },
     {
-      "date": "2026-05-18",
-      "name": "Grisenthwaite Richard Roy",
-      "role": "Chief Architect",
-      "type": "Sale",
-      "price": 209.15,
-      "shares": 24339,
-      "value_usd": 5090502,
-      "post_holding": 0
-    },
-    {
       "date": "2026-05-15",
       "name": "Abbey William",
       "role": "Chief Commercial Officer",
@@ -186,46 +246,6 @@
       "shares": 7000,
       "value_usd": 1487850,
       "post_holding": 57394
-    },
-    {
-      "date": "2026-05-11",
-      "name": "Collins Spencer",
-      "role": "Chief Legal Officer",
-      "type": "Sale",
-      "price": 211.73,
-      "shares": 51961,
-      "value_usd": 11001747,
-      "post_holding": 0
-    },
-    {
-      "date": "2026-04-24",
-      "name": "Abbey William",
-      "role": "Chief Commercial Officer",
-      "type": "Sale",
-      "price": 221.99,
-      "shares": 1577,
-      "value_usd": 350078,
-      "post_holding": 55817
-    },
-    {
-      "date": "2026-04-23",
-      "name": "Abbey William",
-      "role": "Chief Commercial Officer",
-      "type": "Sale",
-      "price": 199,
-      "shares": 1577,
-      "value_usd": 313823,
-      "post_holding": 54240
-    },
-    {
-      "date": "2026-04-22",
-      "name": "Child Jason",
-      "role": "Chief Financial Officer",
-      "type": "Sale",
-      "price": 180,
-      "shares": 21280,
-      "value_usd": 3830400,
-      "post_holding": 153426
     }
   ],
   "top_holders": [

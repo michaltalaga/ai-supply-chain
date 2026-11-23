@@ -23,13 +23,23 @@
       "name": "Edward Screven"
     }
   ],
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=ORCL",
     "top_holders": "https://finance.yahoo.com/quote/ORCL/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-18",
+      "name": "RUSCKOWSKI STEPHEN H",
+      "role": "Director",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 793,
+      "value_usd": 0,
+      "post_holding": 853
+    },
     {
       "date": "2026-10-23",
       "name": "Smith Maria",
