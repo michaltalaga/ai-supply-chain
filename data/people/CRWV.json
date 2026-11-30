@@ -18,7 +18,7 @@
       "name": "Nitin Agrawal"
     }
   ],
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=CRWV",
@@ -26,6 +26,166 @@
   },
   "note": "IPO 2025-03-28; founders pre-AI ran crypto-mining business CoreScientific spinoff",
   "insider_trades": [
+    {
+      "date": "2026-11-20",
+      "name": "Venturo Brian M",
+      "role": "Chief Strategy Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 11387,
+      "value_usd": 0,
+      "post_holding": 313913
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Venturo Brian M",
+      "role": "Chief Strategy Officer",
+      "type": "Sale",
+      "price": 42.28,
+      "shares": 6187,
+      "value_usd": 261612,
+      "post_holding": 307726
+    },
+    {
+      "date": "2026-11-20",
+      "name": "McVeety Kristen J",
+      "role": "GC and Secretary",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 7696,
+      "value_usd": 0,
+      "post_holding": 131103
+    },
+    {
+      "date": "2026-11-20",
+      "name": "McVeety Kristen J",
+      "role": "GC and Secretary",
+      "type": "Sale",
+      "price": 42.28,
+      "shares": 4173,
+      "value_usd": 176450,
+      "post_holding": 126930
+    },
+    {
+      "date": "2026-11-20",
+      "name": "McBee Brannin",
+      "role": "Chief Development Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 8038,
+      "value_usd": 0,
+      "post_holding": 400317
+    },
+    {
+      "date": "2026-11-20",
+      "name": "McBee Brannin",
+      "role": "Chief Development Officer",
+      "type": "Sale",
+      "price": 42.28,
+      "shares": 3864,
+      "value_usd": 163378,
+      "post_holding": 396453
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Jain Sachin",
+      "role": "Chief Operating Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 15645,
+      "value_usd": 0,
+      "post_holding": 193309
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Jain Sachin",
+      "role": "Chief Operating Officer",
+      "type": "Sale",
+      "price": 42.28,
+      "shares": 7655,
+      "value_usd": 323679,
+      "post_holding": 185654
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Intrator Michael N",
+      "role": "CEO and President",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 23443,
+      "value_usd": 0,
+      "post_holding": 572378
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Intrator Michael N",
+      "role": "CEO and President",
+      "type": "Sale",
+      "price": 42.28,
+      "shares": 13753,
+      "value_usd": 581514,
+      "post_holding": 558625
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Goldberg Chen",
+      "role": "EVP, Product & Engineering",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 16733,
+      "value_usd": 0,
+      "post_holding": 84882
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Goldberg Chen",
+      "role": "EVP, Product & Engineering",
+      "type": "Sale",
+      "price": 42.28,
+      "shares": 9053,
+      "value_usd": 382794,
+      "post_holding": 75829
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Baker Jeff",
+      "role": "Principal Accounting Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 2425,
+      "value_usd": 0,
+      "post_holding": 17128
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Baker Jeff",
+      "role": "Principal Accounting Officer",
+      "type": "Sale",
+      "price": 42.28,
+      "shares": 1318,
+      "value_usd": 55730,
+      "post_holding": 15810
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Agrawal Nitin",
+      "role": "Chief Financial Officer",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 19450,
+      "value_usd": 0,
+      "post_holding": 129467
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Agrawal Nitin",
+      "role": "Chief Financial Officer",
+      "type": "Sale",
+      "price": 42.28,
+      "shares": 10550,
+      "value_usd": 446090,
+      "post_holding": 118917
+    },
     {
       "date": "2026-11-10",
       "name": "HUTCHINS GLENN H",
@@ -65,116 +225,6 @@
       "shares": 37500,
       "value_usd": 0,
       "post_holding": 88053
-    },
-    {
-      "date": "2026-11-05",
-      "name": "Goldberg Chen",
-      "role": "EVP, Product & Engineering",
-      "type": "Sale",
-      "price": 46.5,
-      "shares": 19904,
-      "value_usd": 925505,
-      "post_holding": 68149
-    },
-    {
-      "date": "2026-10-29",
-      "name": "Baker Jeff",
-      "role": "Principal Accounting Officer",
-      "type": "Sale",
-      "price": 61.16,
-      "shares": 6670,
-      "value_usd": 407947,
-      "post_holding": 14170
-    },
-    {
-      "date": "2026-10-13",
-      "name": "Jones Jonathan",
-      "role": "Chief Revenue Officer",
-      "type": "Sale",
-      "price": 77.42,
-      "shares": 21569,
-      "value_usd": 1669868,
-      "post_holding": 5392
-    },
-    {
-      "date": "2026-10-12",
-      "name": "Agrawal Nitin",
-      "role": "Chief Financial Officer",
-      "type": "Sale",
-      "price": 80.13,
-      "shares": 22579,
-      "value_usd": 1809260,
-      "post_holding": 110017
-    },
-    {
-      "date": "2026-10-12",
-      "name": "Jones Jonathan",
-      "role": "Chief Revenue Officer",
-      "type": "Sale",
-      "price": 80.36,
-      "shares": 15811,
-      "value_usd": 1270651,
-      "post_holding": 26961
-    },
-    {
-      "date": "2026-10-06",
-      "name": "Agrawal Nitin",
-      "role": "Chief Financial Officer",
-      "type": "Sale",
-      "price": 88.6,
-      "shares": 3,
-      "value_usd": 266,
-      "post_holding": 132596
-    },
-    {
-      "date": "2026-09-30",
-      "name": "Venturo Brian M",
-      "role": "Chief Strategy Officer",
-      "type": "Sale",
-      "price": 87.69,
-      "shares": 65616,
-      "value_usd": 5753867,
-      "post_holding": 302526
-    },
-    {
-      "date": "2026-09-30",
-      "name": "McVeety Kristen J",
-      "role": "GC and Secretary",
-      "type": "Sale",
-      "price": 87.69,
-      "shares": 5,
-      "value_usd": 438,
-      "post_holding": 123316
-    },
-    {
-      "date": "2026-09-30",
-      "name": "McBee Brannin",
-      "role": "Chief Development Officer",
-      "type": "Sale",
-      "price": 87.69,
-      "shares": 56531,
-      "value_usd": 4957203,
-      "post_holding": 392279
-    },
-    {
-      "date": "2026-09-30",
-      "name": "Jain Sachin",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 87.69,
-      "shares": 4,
-      "value_usd": 351,
-      "post_holding": 157095
-    },
-    {
-      "date": "2026-09-30",
-      "name": "Intrator Michael N",
-      "role": "CEO and President",
-      "type": "Sale",
-      "price": 87.69,
-      "shares": 78552,
-      "value_usd": 6888225,
-      "post_holding": 548935
     }
   ],
   "top_holders": [

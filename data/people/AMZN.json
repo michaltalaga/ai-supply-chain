@@ -23,13 +23,143 @@
       "name": "Jeff Bezos"
     }
   ],
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=AMZN",
     "top_holders": "https://finance.yahoo.com/quote/AMZN/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-24",
+      "name": "Zapolsky David",
+      "role": "Senior Vice President",
+      "type": "Sale",
+      "price": 252.23,
+      "shares": 9258,
+      "value_usd": 2335145,
+      "post_holding": 41190
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Jassy Andrew R",
+      "role": "President and CEO",
+      "type": "Sale",
+      "price": 256.34,
+      "shares": 20000,
+      "value_usd": 5126831,
+      "post_holding": 2265766
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "type": "Sale",
+      "price": 256.47,
+      "shares": 14541,
+      "value_usd": 3729332,
+      "post_holding": 21429
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "type": "Sale",
+      "price": 255.21,
+      "shares": 6362,
+      "value_usd": 1623658,
+      "post_holding": 488835
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Zapolsky David",
+      "role": "Senior Vice President",
+      "type": "Sale",
+      "price": 256.43,
+      "shares": 6172,
+      "value_usd": 1582682,
+      "post_holding": 50448
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Olsavsky Brian T",
+      "role": "Senior Vice President and CFO",
+      "type": "Sale",
+      "price": 260,
+      "shares": 6172,
+      "value_usd": 1604720,
+      "post_holding": 118465
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Reynolds Shelley",
+      "role": "Vice President",
+      "type": "Sale",
+      "price": 255.17,
+      "shares": 2343,
+      "value_usd": 597863,
+      "post_holding": 119780
+    },
+    {
+      "date": "2026-11-21",
+      "name": "Jassy Andrew R",
+      "role": "President and CEO",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 50000,
+      "value_usd": 0,
+      "post_holding": 2285766
+    },
+    {
+      "date": "2026-11-21",
+      "name": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 18176,
+      "value_usd": 0,
+      "post_holding": 35970
+    },
+    {
+      "date": "2026-11-21",
+      "name": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 15905,
+      "value_usd": 0,
+      "post_holding": 495197
+    },
+    {
+      "date": "2026-11-21",
+      "name": "Zapolsky David",
+      "role": "Senior Vice President",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 15430,
+      "value_usd": 0,
+      "post_holding": 56620
+    },
+    {
+      "date": "2026-11-21",
+      "name": "Olsavsky Brian T",
+      "role": "Senior Vice President and CFO",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 15430,
+      "value_usd": 0,
+      "post_holding": 124637
+    },
+    {
+      "date": "2026-11-21",
+      "name": "Reynolds Shelley",
+      "role": "Vice President",
+      "type": "Option Exercise",
+      "price": 0,
+      "shares": 2343,
+      "value_usd": 0,
+      "post_holding": 122123
+    },
     {
       "date": "2026-11-18",
       "name": "Huttenlocher Daniel P",
@@ -99,166 +229,6 @@
       "shares": 1565,
       "value_usd": 0,
       "post_holding": 76513
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Huttenlocher Daniel P",
-      "role": "Director",
-      "type": "Option Exercise",
-      "price": 0,
-      "shares": 1565,
-      "value_usd": 0,
-      "post_holding": 27713
-    },
-    {
-      "date": "2026-11-02",
-      "name": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores",
-      "type": "Sale",
-      "price": 243.47,
-      "shares": 1000,
-      "value_usd": 243470,
-      "post_holding": 473681
-    },
-    {
-      "date": "2026-10-01",
-      "name": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores",
-      "type": "Sale",
-      "price": 251.5,
-      "shares": 1000,
-      "value_usd": 251500,
-      "post_holding": 474681
-    },
-    {
-      "date": "2026-09-01",
-      "name": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores",
-      "type": "Sale",
-      "price": 254.77,
-      "shares": 1000,
-      "value_usd": 254770,
-      "post_holding": 475681
-    },
-    {
-      "date": "2026-08-24",
-      "name": "Zapolsky David",
-      "role": "Senior Vice President",
-      "type": "Sale",
-      "price": 259.77,
-      "shares": 9258,
-      "value_usd": 2404951,
-      "post_holding": 41190
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Jassy Andrew R",
-      "role": "President and CEO",
-      "type": "Option Exercise",
-      "price": 0,
-      "shares": 50000,
-      "value_usd": 0,
-      "post_holding": 2255766
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Jassy Andrew R",
-      "role": "President and CEO",
-      "type": "Sale",
-      "price": 259.01,
-      "shares": 20000,
-      "value_usd": 5180213,
-      "post_holding": 2235766
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Garman Matthew S",
-      "role": "CEO Amazon Web Services",
-      "type": "Option Exercise",
-      "price": 0,
-      "shares": 18176,
-      "value_usd": 0,
-      "post_holding": 32335
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Garman Matthew S",
-      "role": "CEO Amazon Web Services",
-      "type": "Sale",
-      "price": 259.06,
-      "shares": 14541,
-      "value_usd": 3766920,
-      "post_holding": 17794
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores",
-      "type": "Option Exercise",
-      "price": 0,
-      "shares": 15905,
-      "value_usd": 0,
-      "post_holding": 483043
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores",
-      "type": "Sale",
-      "price": 259.01,
-      "shares": 6362,
-      "value_usd": 1647810,
-      "post_holding": 476681
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Zapolsky David",
-      "role": "Senior Vice President",
-      "type": "Option Exercise",
-      "price": 0,
-      "shares": 15430,
-      "value_usd": 0,
-      "post_holding": 56620
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Zapolsky David",
-      "role": "Senior Vice President",
-      "type": "Sale",
-      "price": 259.14,
-      "shares": 6172,
-      "value_usd": 1599394,
-      "post_holding": 50448
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Olsavsky Brian T",
-      "role": "Senior Vice President and CFO",
-      "type": "Option Exercise",
-      "price": 0,
-      "shares": 15430,
-      "value_usd": 0,
-      "post_holding": 115379
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Olsavsky Brian T",
-      "role": "Senior Vice President and CFO",
-      "type": "Sale",
-      "price": 260.31,
-      "shares": 6172,
-      "value_usd": 1606633,
-      "post_holding": 109207
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Reynolds Shelley",
-      "role": "Vice President",
-      "type": "Option Exercise",
-      "price": 0,
-      "shares": 2343,
-      "value_usd": 0,
-      "post_holding": 122123
     }
   ],
   "top_holders": [

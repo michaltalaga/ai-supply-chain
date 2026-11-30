@@ -23,13 +23,143 @@
       "name": "Shyam Sankar"
     }
   ],
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=PLTR",
     "top_holders": "https://finance.yahoo.com/quote/PLTR/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-24",
+      "name": "Buckley Jeffrey",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 158.1,
+      "shares": 1250,
+      "value_usd": 197625,
+      "post_holding": 53443
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 158.1,
+      "shares": 28155,
+      "value_usd": 4451421,
+      "post_holding": 438556
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Sankar Shyam",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 158.1,
+      "shares": 37102,
+      "value_usd": 5865975,
+      "post_holding": 795261
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Karp Alexander C.",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 158.1,
+      "shares": 239944,
+      "value_usd": 37936132,
+      "post_holding": 6432258
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Glazer David A.",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 158.1,
+      "shares": 24209,
+      "value_usd": 3827542,
+      "post_holding": 638671
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Buckley Jeffrey",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 158.11,
+      "shares": 1326,
+      "value_usd": 209648,
+      "post_holding": 54693
+    },
+    {
+      "date": "2026-11-20",
+      "name": "THIEL PETER",
+      "role": "Director",
+      "type": "Buy",
+      "price": 143.81,
+      "shares": 850100,
+      "value_usd": 122253519,
+      "post_holding": 850100
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 146.84,
+      "shares": 19164,
+      "value_usd": 2814015,
+      "post_holding": 466711
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Sankar Shyam",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 146.84,
+      "shares": 25253,
+      "value_usd": 3708117,
+      "post_holding": 832363
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Karp Alexander C.",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 146.77,
+      "shares": 253319,
+      "value_usd": 37180171,
+      "post_holding": 6432258
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Glazer David A.",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 146.84,
+      "shares": 16478,
+      "value_usd": 2419607,
+      "post_holding": 662880
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Buckley Jeffrey",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 146.84,
+      "shares": 902,
+      "value_usd": 132447,
+      "post_holding": 56019
+    },
+    {
+      "date": "2026-11-19",
+      "name": "Sankar Shyam",
+      "role": "See Remarks",
+      "type": "Sale",
+      "price": 159.86,
+      "shares": 300000,
+      "value_usd": 47957400,
+      "post_holding": 857616
+    },
     {
       "date": "2026-11-13",
       "name": "Moore Alexander D.",
@@ -79,86 +209,6 @@
       "shares": 16000,
       "value_usd": 3167867,
       "post_holding": 1047095
-    },
-    {
-      "date": "2026-10-09",
-      "name": "Woersching Eric H.",
-      "role": "Director",
-      "type": "Sale",
-      "price": 205,
-      "shares": 1000,
-      "value_usd": 205000,
-      "post_holding": 3465
-    },
-    {
-      "date": "2026-10-08",
-      "name": "Stat Lauren Elaina Friedman",
-      "role": "Director",
-      "type": "Sale",
-      "price": 199,
-      "shares": 5026,
-      "value_usd": 1000174,
-      "post_holding": 46402
-    },
-    {
-      "date": "2026-10-08",
-      "name": "Taylor Ryan D.",
-      "role": "See Remarks",
-      "type": "Sale",
-      "price": 201.15,
-      "shares": 18000,
-      "value_usd": 3620700,
-      "post_holding": 274667
-    },
-    {
-      "date": "2026-10-01",
-      "name": "Stat Lauren Elaina Friedman",
-      "role": "Director",
-      "type": "Sale",
-      "price": 189.95,
-      "shares": 1337,
-      "value_usd": 253963,
-      "post_holding": 51428
-    },
-    {
-      "date": "2026-09-15",
-      "name": "Moore Alexander D.",
-      "role": "Director",
-      "type": "Sale",
-      "price": 172.64,
-      "shares": 16000,
-      "value_usd": 2762292,
-      "post_holding": 1063095
-    },
-    {
-      "date": "2026-09-01",
-      "name": "Stat Lauren Elaina Friedman",
-      "role": "Director",
-      "type": "Sale",
-      "price": 182.5,
-      "shares": 1342,
-      "value_usd": 244915,
-      "post_holding": 52765
-    },
-    {
-      "date": "2026-08-21",
-      "name": "Buckley Jeffrey",
-      "role": "See Remarks",
-      "type": "Sale",
-      "price": 174.29,
-      "shares": 1250,
-      "value_usd": 217862,
-      "post_holding": 56921
-    },
-    {
-      "date": "2026-08-20",
-      "name": "Buckley Jeffrey",
-      "role": "See Remarks",
-      "type": "Sale",
-      "price": 174.83,
-      "shares": 2055,
-      "value_usd": 359271,
-      "post_holding": 58171
     }
   ],
   "top_holders": [

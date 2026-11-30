@@ -23,13 +23,23 @@
       "name": "Manuvir Das"
     }
   ],
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "sources": {
     "leadership": "hand-curated; cross-check stockanalysis.com/stocks/nvda/people/",
     "insider_trades": "https://finviz.com/quote.ashx?t=NVDA",
     "top_holders": "https://finance.yahoo.com/quote/NVDA/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-19",
+      "name": "Teter Timothy S.",
+      "role": "EVP, General Counsel and Sec",
+      "type": "Sale",
+      "price": 151.43,
+      "shares": 30000,
+      "value_usd": 4542781,
+      "post_holding": 2657660
+    },
     {
       "date": "2026-09-21",
       "name": "Teter Timothy S.",
@@ -189,16 +199,6 @@
       "shares": 5396,
       "value_usd": 942944,
       "post_holding": 337120
-    },
-    {
-      "date": "2026-03-20",
-      "name": "Kress Colette",
-      "role": "EVP & Chief Financial Officer",
-      "type": "Sale",
-      "price": 174.89,
-      "shares": 42650,
-      "value_usd": 7458954,
-      "post_holding": 881387
     },
     {
       "date": "2026-03-19",

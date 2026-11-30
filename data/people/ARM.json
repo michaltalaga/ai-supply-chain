@@ -20,13 +20,23 @@
       "note": "SoftBank owns ~90%"
     }
   ],
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=ARM",
     "top_holders": "https://finance.yahoo.com/quote/ARM/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-19",
+      "name": "Child Jason",
+      "role": "Chief Financial Officer",
+      "type": "Sale",
+      "price": 189.73,
+      "shares": 10400,
+      "value_usd": 1973192,
+      "post_holding": 161884
+    },
     {
       "date": "2026-11-17",
       "name": "Grisenthwaite Richard Roy",
@@ -236,16 +246,6 @@
       "shares": 10887,
       "value_usd": 2440212,
       "post_holding": 43353
-    },
-    {
-      "date": "2026-05-15",
-      "name": "Abbey William",
-      "role": "Chief Commercial Officer",
-      "type": "Sale",
-      "price": 212.55,
-      "shares": 7000,
-      "value_usd": 1487850,
-      "post_holding": 57394
     }
   ],
   "top_holders": [

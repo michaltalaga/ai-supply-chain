@@ -11,13 +11,43 @@
       "name": "Wajid Ali"
     }
   ],
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=LITE",
     "top_holders": "https://finance.yahoo.com/quote/LITE/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-25",
+      "name": "Wupen Yuen",
+      "role": "PRESIDENT, GLOBAL BUS. UNITS",
+      "type": "Sale",
+      "price": 447.65,
+      "shares": 115,
+      "value_usd": 51480,
+      "post_holding": 102285
+    },
+    {
+      "date": "2026-11-24",
+      "name": "Wupen Yuen",
+      "role": "PRESIDENT, GLOBAL BUS. UNITS",
+      "type": "Sale",
+      "price": 527.49,
+      "shares": 500,
+      "value_usd": 263745,
+      "post_holding": 102400
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Wupen Yuen",
+      "role": "PRESIDENT, GLOBAL BUS. UNITS",
+      "type": "Sale",
+      "price": 563.07,
+      "shares": 500,
+      "value_usd": 281535,
+      "post_holding": 102900
+    },
     {
       "date": "2026-11-20",
       "name": "Wupen Yuen",
@@ -137,36 +167,6 @@
       "shares": 500,
       "value_usd": 460535,
       "post_holding": 109627
-    },
-    {
-      "date": "2026-09-23",
-      "name": "Wupen Yuen",
-      "role": "PRESIDENT, GLOBAL BUS. UNITS",
-      "type": "Sale",
-      "price": 946.56,
-      "shares": 500,
-      "value_usd": 473280,
-      "post_holding": 110127
-    },
-    {
-      "date": "2026-09-22",
-      "name": "Wupen Yuen",
-      "role": "PRESIDENT, GLOBAL BUS. UNITS",
-      "type": "Sale",
-      "price": 935.55,
-      "shares": 500,
-      "value_usd": 467775,
-      "post_holding": 110627
-    },
-    {
-      "date": "2026-09-21",
-      "name": "Wupen Yuen",
-      "role": "PRESIDENT, GLOBAL BUS. UNITS",
-      "type": "Sale",
-      "price": 959.27,
-      "shares": 500,
-      "value_usd": 479635,
-      "post_holding": 111127
     }
   ],
   "top_holders": [

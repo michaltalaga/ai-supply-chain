@@ -10,7 +10,7 @@
       "name": "David Weigand"
     }
   ],
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=SMCI",
@@ -107,36 +107,6 @@
       "shares": 20980,
       "value_usd": 88850,
       "post_holding": 630780
-    },
-    {
-      "date": "2025-11-26",
-      "name": "TUAN SHERMAN",
-      "role": "Director",
-      "type": "Sale",
-      "price": 33,
-      "shares": 48630,
-      "value_usd": 1604790,
-      "post_holding": 207156
-    },
-    {
-      "date": "2025-11-24",
-      "name": "KAO GEORGE",
-      "role": "SVP, OPERATIONS",
-      "type": "Option Exercise",
-      "price": 10.08,
-      "shares": 56904,
-      "value_usd": 573507,
-      "post_holding": 191595
-    },
-    {
-      "date": "2025-11-24",
-      "name": "KAO GEORGE",
-      "role": "SVP, OPERATIONS",
-      "type": "Sale",
-      "price": 32.83,
-      "shares": 56904,
-      "value_usd": 1868221,
-      "post_holding": 134691
     }
   ],
   "top_holders": [

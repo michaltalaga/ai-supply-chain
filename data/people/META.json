@@ -30,13 +30,33 @@
       "name": "Chris Cox"
     }
   ],
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "sources": {
     "leadership": "hand-curated",
     "insider_trades": "https://finviz.com/quote.ashx?t=META",
     "top_holders": "https://finance.yahoo.com/quote/META/holders/"
   },
   "insider_trades": [
+    {
+      "date": "2026-11-23",
+      "name": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "type": "Sale",
+      "price": 600,
+      "shares": 837,
+      "value_usd": 502200,
+      "post_holding": 10016
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "type": "Sale",
+      "price": 600,
+      "shares": 629,
+      "value_usd": 377400,
+      "post_holding": 662
+    },
     {
       "date": "2026-11-17",
       "name": "LI SUSAN J",
@@ -236,36 +256,6 @@
       "shares": 629,
       "value_usd": 396918,
       "post_holding": 776
-    },
-    {
-      "date": "2026-11-02",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 614.15,
-      "shares": 946,
-      "value_usd": 580986,
-      "post_holding": 4094
-    },
-    {
-      "date": "2026-11-02",
-      "name": "Olivan Javier",
-      "role": "Chief Operating Officer",
-      "type": "Sale",
-      "price": 614.15,
-      "shares": 629,
-      "value_usd": 386300,
-      "post_holding": 833
-    },
-    {
-      "date": "2026-11-02",
-      "name": "Andreessen Marc L",
-      "role": "Director",
-      "type": "Sale",
-      "price": 609.74,
-      "shares": 20951,
-      "value_usd": 12774646,
-      "post_holding": 0
     }
   ],
   "top_holders": [
